@@ -4,7 +4,5 @@ Hi, I’m Maathu 👋 HDCSE Student | Web Developer | Python Learner | AI
 
 🛠️ Skills HTML, CSS, JavaScript, Python, Git & GitHub, Responsive Web Design 🌐 Portfolio
 
-Visit my portfolio:
-
-https://maathu-24.github.io/Maathu-portfolio
+Visit my  Portfolio: https://maathu.is-a.dev/
 
